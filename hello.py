@@ -1,5 +1,5 @@
 print("Hello, World!")
 
 
-pritn("hi")
+pritnt("hi")
 
